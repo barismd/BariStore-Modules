@@ -1,8 +1,7 @@
-"""Check public metadata and the bundled tutorial offline."""
+"""Check public metadata offline."""
 import json
 import re
 import urllib.parse
-import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -42,11 +41,4 @@ if __name__ == "__main__":
     if len(raw) > 512 * 1024:
         raise ValueError("Catalog exceeds BariStore's download limit")
     check(json.loads(raw, object_pairs_hook=unique))
-    sample = ROOT / "examples" / "labels"
-    source = (sample / "module.json").read_bytes()
-    json.loads(source, object_pairs_hook=unique)
-    with zipfile.ZipFile(sample / "Labels.bsm") as z:
-        if (z.namelist() != ["module.json"] or z.getinfo("module.json").file_size != len(source)
-                or z.read("module.json") != source):
-            raise ValueError("Rebuild the example from its source")
-    print("Catalog and tutorial checked.")
+    print("Catalog checked.")

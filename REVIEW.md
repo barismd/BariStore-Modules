@@ -19,4 +19,4 @@ Example entry with fictional values
 }
 ```
 
-The automated check validates catalog metadata and the local tutorial. It does not fetch submitted packages, audit code, grant approval or publish entries. A catalog hash pins one download. Also inspect the module’s own update behavior before approval.
+The automated check validates catalog metadata. It does not fetch submitted packages, audit code, grant approval or publish entries. A catalog hash pins one download. Also inspect the module’s own update behavior before approval.
