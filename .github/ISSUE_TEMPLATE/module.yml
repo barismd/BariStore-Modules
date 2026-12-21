@@ -1,0 +1,46 @@
+name: Module review
+description: Submit an open-source module to the owner for manual review
+title: "[Module] "
+body:
+  - type: input
+    id: module
+    attributes:
+      label: Name, ID and version
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What does it do and who needs it?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source URL and exact commit
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Versioned HTTPS link to the .bsm
+    validations:
+      required: true
+  - type: textarea
+    id: integrity
+    attributes:
+      label: License, SHA-256, signing fingerprint and reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Permissions, data handling, domains and conflicts
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Screenshots, supported platforms and test steps
+    validations:
+      required: true
