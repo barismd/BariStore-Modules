@@ -1,1 +1,11 @@
-{"schema":1,"modules":[]}
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "io.github.barismd.baristoretv",
+      "name": "BariStoreTV",
+      "url": "https://github.com/barismd/BariStoreTV/releases/download/v1.0.0/BariStoreTV.bsm",
+      "sha256": "a9459c43e25224343dd133e913165c5d34d1161d36ac2f1d1ec478bbc23d009b"
+    }
+  ]
+}
